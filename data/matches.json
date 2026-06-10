@@ -1,0 +1,393 @@
+[
+  {
+    "id": "match_1781128740203_uvovkd",
+    "date": "2026-05-23",
+    "patch": "2.1.67a",
+    "team1": "WHIGGERS",
+    "team2": "N1k Leaders",
+    "winner": "team2",
+    "duration": 20,
+    "vod": "https://www.youtube.com/live/e4Gyfybv-pw?si=ONHRFLRHTQCcgHUQ&t=5173",
+    "team1Picks": [
+      "Khufra",
+      "Moskov",
+      "Yve",
+      "Badang",
+      "Yi Sun-shin"
+    ],
+    "team1Bans": [
+      "Fanny",
+      "Zhuxin",
+      "Harith",
+      "Zetian",
+      "Yu Zhong"
+    ],
+    "team2Picks": [
+      "Minotaur",
+      "Leomord",
+      "Karrie",
+      "Gord",
+      "Terizla"
+    ],
+    "team2Bans": [
+      "Suyou",
+      "Harley",
+      "Sora",
+      "Guinevere",
+      "Phoveus"
+    ],
+    "createdAt": "2026-06-10T21:59:00.203Z"
+  },
+  {
+    "id": "match_1781129165497_kvkew0",
+    "date": "2026-05-23",
+    "patch": "2.1.67a",
+    "team1": "Team Perfect",
+    "team2": "Espada eAsports",
+    "winner": "team1",
+    "duration": 10,
+    "vod": "https://www.youtube.com/live/e4Gyfybv-pw?si=CA9zQDJZYaD2wmgY&t=8120",
+    "team1Picks": [
+      "Zhuxin",
+      "Hylos",
+      "Suyou",
+      "Lapu-Lapu",
+      "Beatrix"
+    ],
+    "team1Bans": [
+      "Phoveus",
+      "Freya",
+      "Harley",
+      "Minotaur",
+      "Yi Sun-shin"
+    ],
+    "team2Picks": [
+      "Zetian",
+      "Minsitthar",
+      "Granger",
+      "Atlas",
+      "Aamon"
+    ],
+    "team2Bans": [
+      "Karrie",
+      "Leomord",
+      "Benedetta",
+      "Clint",
+      "Irithel"
+    ],
+    "createdAt": "2026-06-10T22:06:05.497Z"
+  },
+  {
+    "id": "match_1781129722464_s11o5y",
+    "date": "2026-05-23",
+    "patch": "2.1.67a",
+    "team1": "ALL STARS",
+    "team2": "Perfect new",
+    "winner": "team1",
+    "duration": 13,
+    "vod": "https://www.youtube.com/live/tS3B_vBeb-Q?si=3APUArbPSkACwiHr&t=2977",
+    "team1Picks": [
+      "Guinevere",
+      "Sora",
+      "Gord",
+      "Clint",
+      "Belerick"
+    ],
+    "team1Bans": [
+      "Hilda",
+      "Khaleed",
+      "Zhuxin",
+      "Freya",
+      "Marcel"
+    ],
+    "team2Picks": [
+      "Harith",
+      "Harley",
+      "Kagura",
+      "Hylos",
+      "Lapu-Lapu"
+    ],
+    "team2Bans": [
+      "Obsidia",
+      "Badang",
+      "Suyou",
+      "Karrie",
+      "Grock"
+    ],
+    "createdAt": "2026-06-10T22:15:22.464Z"
+  },
+  {
+    "id": "match_1781130003228_1v42m9",
+    "date": "2026-05-23",
+    "patch": "2.1.67a",
+    "team1": "Siliverla",
+    "team2": "sevenMIX",
+    "winner": "team1",
+    "duration": 16,
+    "vod": "https://www.youtube.com/live/tS3B_vBeb-Q?si=9Uy6URTgl9K0vph-&t=5701",
+    "team1Picks": [
+      "Zhuxin",
+      "Badang",
+      "Guinevere",
+      "Phoveus",
+      "Moskov"
+    ],
+    "team1Bans": [
+      "Leomord",
+      "Harith",
+      "Freya",
+      "Yve",
+      "Granger"
+    ],
+    "team2Picks": [
+      "Harley",
+      "Grock",
+      "Lapu-Lapu",
+      "Luo Yi",
+      "Obsidia"
+    ],
+    "team2Bans": [
+      "Gusion",
+      "Arlott",
+      "Claude",
+      "Karrie",
+      "Sora"
+    ],
+    "createdAt": "2026-06-10T22:20:03.228Z",
+    "updatedAt": "2026-06-10T22:26:25.273Z"
+  },
+  {
+    "id": "match_1781130323424_snscom",
+    "date": "2026-05-23",
+    "patch": "2.1.67a",
+    "team1": "Gotei 13",
+    "team2": "Invalid Team",
+    "winner": "team2",
+    "duration": 12,
+    "vod": "https://www.youtube.com/live/tS3B_vBeb-Q?si=VsGJ1B4OVyV7Iv8M&t=8436",
+    "team1Picks": [
+      "Clint",
+      "Fredrinn",
+      "Gusion",
+      "Minotaur",
+      "Guinevere"
+    ],
+    "team1Bans": [
+      "Lapu-Lapu",
+      "Zhuxin",
+      "Harley",
+      "Gloo",
+      "Karrie"
+    ],
+    "team2Picks": [
+      "Suyou",
+      "Sora",
+      "Kimmy",
+      "Kalea",
+      "Bruno"
+    ],
+    "team2Bans": [
+      "Harith",
+      "Grock",
+      "Marcel",
+      "Kaja",
+      "Angela"
+    ],
+    "createdAt": "2026-06-10T22:25:23.424Z"
+  },
+  {
+    "id": "match_1781130843183_2q9vp8",
+    "date": "2026-05-23",
+    "patch": "2.1.67a",
+    "team1": "Fearless Crows",
+    "team2": "ZNX KENZO",
+    "winner": "team1",
+    "duration": 10,
+    "vod": "https://www.youtube.com/live/U981qPCDj54?si=bNLVJ99Ou4RRhBAl&t=1130",
+    "team1Picks": [
+      "Freya",
+      "Marcel",
+      "Sora",
+      "Yi Sun-shin",
+      "Yve"
+    ],
+    "team1Bans": [
+      "Hilda",
+      "Phoveus",
+      "Harley",
+      "Leomord",
+      "Claude"
+    ],
+    "team2Picks": [
+      "Minsitthar",
+      "Cecilion",
+      "Carmilla",
+      "Karrie",
+      "Hayabusa"
+    ],
+    "team2Bans": [
+      "Suyou",
+      "Yu Zhong",
+      "Zhuxin",
+      "Granger",
+      "Gord"
+    ],
+    "createdAt": "2026-06-10T22:34:03.183Z"
+  },
+  {
+    "id": "match_1781131098226_6nqe1z",
+    "date": "2026-05-23",
+    "patch": "2.1.67a",
+    "team1": "DND ESPORTS",
+    "team2": "TTM FAMILY",
+    "winner": "team1",
+    "duration": 17,
+    "vod": "https://www.youtube.com/live/U981qPCDj54?si=XNK8g25soVqQah6i&t=2452",
+    "team1Picks": [
+      "Harith",
+      "Minotaur",
+      "Zetian",
+      "Alice",
+      "Leomord"
+    ],
+    "team1Bans": [
+      "Harley",
+      "Zhuxin",
+      "Gloo",
+      "Suyou",
+      "Phoveus"
+    ],
+    "team2Picks": [
+      "Julian",
+      "Belerick",
+      "Obsidia",
+      "Thamuz",
+      "Aurora"
+    ],
+    "team2Bans": [
+      "Marcel",
+      "Sora",
+      "Gusion",
+      "Yu Zhong",
+      "X.Borg"
+    ],
+    "createdAt": "2026-06-10T22:38:18.226Z"
+  },
+  {
+    "id": "match_1781131435951_j081mz",
+    "date": "2026-05-23",
+    "patch": "2.1.67a",
+    "team1": "R.ELLIOT",
+    "team2": "NWS-TEAM",
+    "winner": "team1",
+    "duration": 25,
+    "vod": "https://www.youtube.com/live/U981qPCDj54?si=r0QTDpd4hH_bksDd&t=5114",
+    "team1Picks": [
+      "Suyou",
+      "Hilda",
+      "Terizla",
+      "Melissa",
+      "Xavier"
+    ],
+    "team1Bans": [
+      "Harley",
+      "Grock",
+      "Minotaur",
+      "Guinevere",
+      "Yi Sun-shin"
+    ],
+    "team2Picks": [
+      "Badang",
+      "Pharsa",
+      "Karrie",
+      "Yu Zhong",
+      "Gusion"
+    ],
+    "team2Bans": [
+      "Leomord",
+      "Zhuxin",
+      "Johnson",
+      "Clint",
+      "Valentina"
+    ],
+    "createdAt": "2026-06-10T22:43:55.951Z"
+  },
+  {
+    "id": "match_1781131614465_himqzs",
+    "date": "2026-05-23",
+    "patch": "2.1.67a",
+    "team1": "FATALITY ESPORTS",
+    "team2": "EPIC TEAM",
+    "winner": "team2",
+    "duration": 13,
+    "vod": "https://www.youtube.com/live/U981qPCDj54?si=v_SZZujB6fWNr-H7&t=9597",
+    "team1Picks": [
+      "Guinevere",
+      "Kalea",
+      "Suyou",
+      "Moskov",
+      "Valir"
+    ],
+    "team1Bans": [
+      "Franco",
+      "Zhuxin",
+      "Sora",
+      "Harley",
+      "Yi Sun-shin"
+    ],
+    "team2Picks": [
+      "Clint",
+      "Atlas",
+      "Arlott",
+      "Martis",
+      "Kadita"
+    ],
+    "team2Bans": [
+      "Zetian",
+      "Badang",
+      "Marcel",
+      "Claude",
+      "Gusion"
+    ],
+    "createdAt": "2026-06-10T22:46:54.465Z"
+  },
+  {
+    "id": "match_1781131947845_j2zloh",
+    "date": "2026-05-23",
+    "patch": "2.1.67a",
+    "team1": "Octopus_gaming",
+    "team2": "Max_Level",
+    "winner": "team2",
+    "duration": 15,
+    "vod": "https://www.youtube.com/live/zIDm_Zf_T9Q?si=xAatecdP673YXneG&t=809",
+    "team1Picks": [
+      "Uranus",
+      "Valir",
+      "Minotaur",
+      "Alpha",
+      "Beatrix"
+    ],
+    "team1Bans": [
+      "Harley",
+      "-",
+      "Gloo",
+      "Karrie",
+      "Julian"
+    ],
+    "team2Picks": [
+      "Harith",
+      "Yu Zhong",
+      "Zetian",
+      "Hylos",
+      "Fanny"
+    ],
+    "team2Bans": [
+      "Yi Sun-shin",
+      "Leomord",
+      "Zhuxin",
+      "Suyou",
+      "Fredrinn"
+    ],
+    "createdAt": "2026-06-10T22:52:27.845Z"
+  }
+]
